@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr Baugnan Davide – Candidate à la présidence de l’AIHCI</title>
+<meta name="description" content="De la garde au grade, par l’excellence. Programme de Dr Baugnan Davide pour une AIHCI forte, moderne et solidaire.">
+<meta name="theme-color" content="#0c2340">
+<meta property="og:title" content="Dr Baugnan Davide – Présidence de l’AIHCI">
+<meta property="og:description" content="De la garde au grade, par l’excellence. Découvrez le programme.">
+<meta property="og:type" content="website">
+<!-- À ACTIVER après mise en ligne : mettre l’URL complète de l’image (1200x630) -->
+<!-- <meta property="og:image" content="https://VOTRE-SITE.netlify.app/og.jpg"> -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c2340'/%3E%3Cpath d='M3 17h7l3-7 4 14 3-7h9' fill='none' stroke='%23e8a317' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root{--navy:#0c2340;--navy2:#143a66;--green:#137a4b;--gold:#e8a317;--paper:#f6f8fb;--ink:#17212b;--mute:#58656f;--line:#dbe3ec;--serif:Georgia,'Times New Roman',serif;--sans:'Segoe UI',system-ui,-apple-system,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:var(--sans);color:var(--ink);line-height:1.65;background:#fff;padding-bottom:64px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:960px;margin:0 auto;padding:0 1.25rem}
+section{padding:4rem 0}
+h2{font-family:var(--serif);font-size:clamp(1.6rem,4vw,2.2rem);color:var(--navy);line-height:1.2;margin-bottom:.6rem}
+.lead{color:var(--mute);max-width:60ch;margin-bottom:2rem}
+.alt{background:var(--paper)}
+/* header */
+header{position:fixed;inset:0 0 auto;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:50}
+.bar{display:flex;align-items:center;justify-content:space-between;height:56px}
+.brand{font-family:var(--serif);font-weight:700;color:var(--navy);text-decoration:none}
+nav ul{display:flex;gap:1.4rem;list-style:none}
+nav a{text-decoration:none;font-size:.93rem;color:var(--ink)}
+nav a:hover{color:var(--green)}
+.burger{display:none;background:none;border:0;font-size:1.6rem;color:var(--navy);padding:.2rem .5rem}
+.btn{display:inline-block;padding:.7rem 1.4rem;border-radius:6px;background:var(--gold);color:var(--navy);font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:.95rem;font-family:inherit}
+.btn:hover{filter:brightness(1.06)}
+.btn.ghost{background:transparent;border:2px solid #fff;color:#fff}
+.btn.wa{background:#1fa855;color:#fff}
+.btn.dark{background:var(--navy);color:#fff}
+/* hero */
+.hero{background:var(--navy);color:#fff;padding:7rem 0 4.5rem;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.5fr 1fr;gap:2.5rem;align-items:center}
+.hero h1{font-family:var(--serif);font-size:clamp(2.6rem,8vw,4.6rem);line-height:1.02;font-weight:400}
+.hero h1 b{display:block;font-weight:700}
+.ecg{display:block;width:100%;max-width:420px;height:34px;margin:.9rem 0 1.2rem}
+.hero .by{font-size:1.15rem;opacity:.92;margin-bottom:.4rem}
+.hero .role{opacity:.75;max-width:46ch;margin-bottom:1.8rem;font-size:.98rem}
+.cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.portrait{aspect-ratio:4/5;border-radius:10px;background:linear-gradient(160deg,var(--navy2),#0a1a30);border:1px solid rgba(255,255,255,.18);overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.portrait span{font-family:var(--serif);font-size:4.5rem;color:var(--gold)}
+/* mot */
+.mot{max-width:62ch;font-family:var(--serif);font-size:1.2rem;line-height:1.75}
+.mot p+p{margin-top:1rem}
+.sign{margin-top:1.4rem;font-family:var(--sans);font-size:.95rem;color:var(--mute)}
+.profile{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.8rem}
+.profile li{list-style:none;border:1px solid var(--line);background:#fff;border-radius:4px;padding:.35rem .8rem;font-size:.9rem}
+/* constat */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem}
+.facts div{border-left:4px solid var(--gold);padding-left:1rem}
+.facts strong{display:block;color:var(--navy);margin-bottom:.2rem}
+/* vision / méthode */
+.four{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;border:1px solid var(--line)}
+.four div{padding:1.4rem;border-right:1px solid var(--line);background:#fff}
+.four div:last-child{border-right:0}
+.four strong{font-family:var(--serif);font-size:1.35rem;color:var(--green);display:block}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;margin-top:2rem}
+.steps div{padding-top:.8rem;border-top:3px solid var(--navy)}
+.steps strong{display:block;font-family:var(--serif);font-size:1.2rem;color:var(--navy)}
+/* 45 jours */
+.tl{list-style:none;border-left:3px solid var(--green);margin-left:.5rem;padding-left:1.6rem}
+.tl li{position:relative;padding-bottom:1.6rem}
+.tl li::before{content:"";position:absolute;left:-2.2rem;top:.35rem;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--green)}
+.tl strong{color:var(--navy)}
+.tl small{display:block;color:var(--green);font-weight:700}
+.bilan{margin-top:1rem;background:var(--navy);color:#fff;border-radius:8px;padding:1.4rem 1.6rem}
+.bilan h3{font-family:var(--serif);font-weight:400;font-size:1.25rem;margin-bottom:.6rem}
+.bilan ul{padding-left:1.1rem}
+/* priorités */
+details{border:1px solid var(--line);border-radius:8px;background:#fff;margin-bottom:.8rem}
+summary{cursor:pointer;padding:1rem 1.2rem;font-weight:700;color:var(--navy);list-style:none;display:flex;gap:.9rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary i{font-style:normal;font-family:var(--serif);width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;flex:none}
+summary::after{content:"+";margin-left:auto;font-size:1.4rem;color:var(--green)}
+details[open] summary::after{content:"–"}
+details[open]{border-color:var(--green)}
+details ul{padding:0 1.2rem 1.2rem 3.8rem}
+details li{margin:.3rem 0}
+details .eng{margin:0 1.2rem 1.2rem 3.8rem;font-style:italic;color:var(--green);font-weight:600}
+.lib{margin-top:1.5rem;border:2px solid var(--gold);border-radius:8px;padding:1.3rem 1.5rem;background:#fffaf0}
+.lib h3{font-family:var(--serif);color:var(--navy);margin-bottom:.3rem}
+/* soutien */
+.soutien{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+form{background:#fff;border:1px solid var(--line);border-radius:10px;padding:1.6rem}
+label{display:block;font-weight:600;font-size:.92rem;margin-bottom:.3rem}
+.f{margin-bottom:1rem}
+input,textarea{width:100%;padding:.7rem .9rem;border:1.5px solid #c7d3df;border-radius:6px;font:inherit}
+textarea{min-height:90px;resize:vertical}
+.hp{display:none}
+.note{font-size:.82rem;color:var(--mute);margin-top:.7rem}
+#ok{display:none;background:#e8f5ee;border:1px solid var(--green);padding:1rem;border-radius:6px;color:#0d5a37;font-weight:600}
+.side p{margin-bottom:1rem}
+.side .cta{flex-direction:column;align-items:flex-start}
+footer{background:var(--navy);color:#fff;padding:2.5rem 0;text-align:center}
+footer p{opacity:.85;margin:.2rem 0}
+footer a{margin:0 .6rem}
+.sticky{display:none}
+@media(max-width:780px){
+ .burger{display:block}
+ nav ul{display:none;position:absolute;top:56px;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:.5rem 1.25rem 1rem;border-bottom:1px solid var(--line)}
+ nav ul.open{display:flex}nav li{padding:.7rem 0;border-bottom:1px solid var(--line)}
+ .hero .wrap,.soutien{grid-template-columns:1fr}
+ .portrait{max-width:280px;order:-1}
+ .four div{border-right:0;border-bottom:1px solid var(--line)}
+ .sticky{display:flex;position:fixed;bottom:0;left:0;right:0;gap:.5rem;padding:.6rem;background:#fff;border-top:1px solid var(--line);z-index:60}
+ .sticky .btn{flex:1;text-align:center;padding:.7rem .4rem}
+ header .btn{display:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{header,.sticky,form,.cta,.side,.burger{display:none!important}body{padding:0}.hero{background:#fff!important;color:#000;padding:1rem 0}.portrait{display:none}details{break-inside:avoid}details>*{display:block!important}.hero .role,.hero .by{color:#000}section{padding:1.2rem 0}.bilan{background:#fff;color:#000;border:1px solid #000}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap bar">
+ <a class="brand" href="#accueil">Dr Baugnan</a>
+ <button class="burger" aria-label="Ouvrir le menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+ <nav><ul id="menu">
+  <li><a href="#candidate">La candidate</a></li>
+  <li><a href="#vision">Vision</a></li>
+  <li><a href="#jours">45 jours</a></li>
+  <li><a href="#priorites">Priorités</a></li>
+  <li><a href="#soutien">Soutenir</a></li>
+ </ul></nav>
+ <a class="btn" href="#soutien">Je soutiens</a>
+</div></header>
+
+<main>
+<section class="hero" id="accueil" style="padding-bottom:4.5rem"><div class="wrap">
+ <div>
+  <h1>De la garde <b>au grade,</b></h1>
+  <svg class="ecg" viewBox="0 0 420 34" aria-hidden="true"><path d="M0 18h130l14-14 18 28 16-14h242" fill="none" stroke="#e8a317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <p class="by" style="font-family:var(--serif);font-size:1.5rem">par l’excellence.</p>
+  <p class="role"><strong>Dr Baugnan Davide</strong>, candidate à la présidence de l’Association des Internes et Anciens Internes des Hôpitaux de Côte d’Ivoire (AIHCI).</p>
+  <div class="cta">
+   <a class="btn" href="#priorites">Lire le programme</a>
+   <a class="btn ghost" href="#soutien">Soutenir la candidature</a>
+  </div>
+ </div>
+ <div class="portrait">
+  <span aria-hidden="true">DB</span>
+  <!-- Déposez photo.jpg (portrait vertical) à côté de index.html -->
+  <img src="photo.jpg" alt="Portrait de Dr Baugnan Davide" onerror="this.remove()">
+ </div>
+</div></section>
+
+<section id="candidate"><div class="wrap">
+ <h2>Pourquoi je me présente</h2>
+ <div class="mot">
+  <!-- TEXTE À VALIDER ET RÉÉCRIRE PAR LA CANDIDATE, avec ses mots -->
+  <p>Chers confrères, chères consœurs. Nous connaissons tous les nuits de garde, les états d’émoluments qui tardent, les internats qui vieillissent. Nous connaissons aussi notre envie d’apprendre et de bien soigner.</p>
+  <p>Je me présente pour que l’AIHCI écoute chacun, négocie avec fermeté, et rende compte de chaque résultat. Sans promesse en l’air : un travail bien fait, et vérifiable.</p>
+  <p class="sign">Dr Baugnan Davide</p>
+ </div>
+ <ul class="profile">
+  <li>Interne en neurologie médicale, 3<sup>e</sup> année</li>
+  <li>Responsable SYNESS</li>
+  <li>Responsable SYNIAIH CI</li>
+  <li>Membre du secrétariat général de l’AIHCI</li>
+  <li>Honnêteté · Fiabilité · Travail bien fait</li>
+ </ul>
+</div></section>
+
+<section class="alt" id="vision"><div class="wrap">
+ <h2>Le constat, l’ambition</h2>
+ <div class="facts" style="margin-bottom:2.5rem">
+  <div><strong>Le constat</strong>Retards de salaires, difficultés de travail, besoin de formation continue.</div>
+  <div><strong>Le défi</strong>Renforcer la représentation et l’accompagnement des internes.</div>
+  <div><strong>L’ambition</strong>Une AIHCI forte, moderne, solidaire et tournée vers l’avenir.</div>
+ </div>
+ <div class="four">
+  <div><strong>Forte</strong>dans la défense des internes</div>
+  <div><strong>Moderne</strong>dans sa gouvernance</div>
+  <div><strong>Solidaire</strong>dans son fonctionnement</div>
+  <div><strong>Ambitieuse</strong>pour l’avenir</div>
+ </div>
+ <div class="steps">
+  <div><strong>Écouter</strong>Les internes, sur le terrain et dans chaque CHU.</div>
+  <div><strong>Négocier</strong>Avec toutes les autorités et structures de tutelle.</div>
+  <div><strong>Rendre compte</strong>Des résultats, régulièrement et publiquement.</div>
+ </div>
+</div></section>
+
+<section id="jours"><div class="wrap">
+ <h2>Les 45 premiers jours</h2>
+ <p class="lead">Trois chantiers lancés dès la prise de fonction, puis un bilan public à intervalles réguliers.</p>
+ <ol class="tl">
+  <li><small>Dès le début</small><strong>Rencontrer toutes nos structures de tutelle</strong><br>Poser le dialogue avec chaque interlocuteur.</li>
+  <li><small>En cours de route</small><strong>État des lieux et réhabilitation des internats</strong><br>Constat précis, puis stratégie de remise en état.</li>
+  <li><small>Avant le jour 45</small><strong>Toilettage des textes de l’association</strong><br>Des règles claires et à jour.</li>
+ </ol>
+ <div class="bilan">
+  <h3>Réévaluation périodique : nous rendrons des comptes sur</h3>
+  <ul>
+   <li>Les démarches sur les émoluments</li>
+   <li>Le déploiement de l’annuaire des internes</li>
+   <li>Les conditions de garde</li>
+   <li>Les premières actions de formation continue</li>
+  </ul>
+ </div>
+</div></section>
+
+<section class="alt" id="priorites"><div class="wrap">
+ <h2>Cinq priorités</h2>
+ <p class="lead">Touchez une priorité pour voir les engagements.</p>
+
+ <details open><summary><i>1</i>Sécurité des internes</summary><ul>
+  <li>Rencontre avec les structures responsables de la sécurité dans les CHU</li>
+  <li>Accompagnement juridique</li>
+  <li>Recensement systématique de toutes les agressions</li>
+  <li>Un numéro dédié pour les déclarations</li>
+  <li>Un comité d’écoute et d’entraide</li>
+ </ul></details>
+
+ <details><summary><i>2</i>Gestion des émoluments</summary><ul>
+  <li>Signature annuelle des états des émoluments</li>
+  <li>Délai de traitement des états réduit</li>
+  <li>Dialogue permanent avec les autorités</li>
+  <li>Comité de suivi des paiements</li>
+  <li>Fonds de solidarité d’urgence (décès, mariage, naissance)</li>
+  <li>Prise en compte des risques liés aux gardes et aux conditions de travail</li>
+ </ul><p class="eng">Parce qu’un interne doit être payé à temps.</p></details>
+
+ <details><summary><i>3</i>Bien-être et solidarité</summary><ul>
+  <li>Locaux de garde dignes</li>
+  <li>Cellule d’écoute psychologique et formation à la gestion du stress</li>
+  <li>Renforcement des capacités d’accueil, réhabilitation des internats</li>
+  <li>Couverture santé adaptée aux internes</li>
+  <li>Événements sociaux réguliers</li>
+  <li>Annuaire des internes pour communiquer et réseauter</li>
+ </ul></details>
+
+ <details><summary><i>4</i>Modernisation de l’AIHCI</summary><ul>
+  <li>Comptes-rendus du BEN et bilans financiers publiés régulièrement</li>
+  <li>Plateforme numérique pour recueillir l’avis des internes</li>
+  <li>Assemblées générales régulières, avec visioconférence pour les CHU de l’intérieur</li>
+  <li>Site web moderne : information, ressources, échanges</li>
+  <li>Présence active sur les réseaux sociaux et newsletter régulière</li>
+  <li>Échanges avec d’autres associations d’internes, au niveau national et international</li>
+ </ul></details>
+
+ <details><summary><i>5</i>Formation continue</summary><ul>
+  <li>Accès facilité aux congrès</li>
+  <li>Webinaires réguliers</li>
+  <li>Ateliers de sensibilisation à l’entrepreneuriat</li>
+  <li>Information sur les nouvelles spécialités, les avancées technologiques et les évolutions réglementaires</li>
+ </ul></details>
+
+ <div class="lib">
+  <h3>La bibliothèque numérique AIHCI, ouverte 24h/24</h3>
+  <p>Thèses et mémoires, revues scientifiques, accès facilité aux bases de données internationales. Pour étudier après une garde, à n’importe quelle heure.</p>
+ </div>
+ <p style="margin-top:1.5rem"><button class="btn dark" onclick="window.print()">Télécharger le programme (PDF)</button></p>
+</div></section>
+
+<section id="soutien"><div class="wrap soutien">
+ <div class="side">
+  <h2>Soutenir la candidature</h2>
+  <p>Laissez votre nom pour rejoindre le réseau de soutien, ou parlez-en autour de vous. Un message suffit.</p>
+  <div class="cta">
+   <!-- Remplacer par le vrai lien d’invitation du groupe WhatsApp -->
+   <a class="btn wa" href="https://chat.whatsapp.com/LIEN_DU_GROUPE" target="_blank" rel="noopener">Rejoindre le groupe WhatsApp</a>
+   <a class="btn dark" id="share" href="#">Partager le programme sur WhatsApp</a>
+  </div>
+ </div>
+ <form name="soutien" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="f">
+  <input type="hidden" name="form-name" value="soutien">
+  <p class="hp"><label>Ne pas remplir <input name="bot-field"></label></p>
+  <div class="f"><label for="nom">Nom complet *</label><input id="nom" name="nom" required autocomplete="name"></div>
+  <div class="f"><label for="chu">CHU ou structure</label><input id="chu" name="chu" placeholder="CHU de Cocody, Treichville, Bouaké…"></div>
+  <div class="f"><label for="ct">Téléphone ou email</label><input id="ct" name="contact" autocomplete="tel"></div>
+  <div class="f"><label for="msg">Message (facultatif)</label><textarea id="msg" name="message"></textarea></div>
+  <button class="btn" style="width:100%" type="submit">Envoyer mon soutien</button>
+  <p class="note">Vos informations servent uniquement à la campagne et ne sont jamais revendues.</p>
+  <p id="ok" role="status">Merci, votre soutien est enregistré.</p>
+ </form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <p><strong>Dr Baugnan Davide</strong></p>
+ <p>Candidate à la présidence de l’AIHCI</p>
+ <p style="font-family:var(--serif);font-style:italic;margin-top:.8rem">« De la garde au grade, par l’excellence »</p>
+ <p style="margin-top:1rem;font-size:.9rem">
+  <!-- Ajouter les vrais liens -->
+  <a href="#">Facebook</a><a href="#">Instagram</a><a href="#">Contact</a>
+ </p>
+</div></footer>
+
+<div class="sticky">
+ <a class="btn" href="#soutien">Je soutiens</a>
+ <a class="btn wa" id="share2" href="#">Partager</a>
+</div>
+
+<script>
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+// Partage WhatsApp avec lien préchargé
+var msg='Découvrez le programme de Dr Baugnan Davide, candidate à la présidence de l’AIHCI : '+location.href;
+['share','share2'].forEach(function(id){var a=document.getElementById(id);a.href='https://wa.me/?text='+encodeURIComponent(msg);a.target='_blank';a.rel='noopener'});
+// Envoi du formulaire sans quitter la page (Netlify Forms)
+document.getElementById('f').addEventListener('submit',function(e){
+ e.preventDefault();var f=this,d=new URLSearchParams(new FormData(f)).toString();
+ fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:d})
+ .then(function(r){if(!r.ok)throw 0;f.reset();document.getElementById('ok').style.display='block'})
+ .catch(function(){alert('Envoi impossible pour le moment. Réessayez ou rejoignez le groupe WhatsApp.')});
+});
+</script>
+</body>
+</html>
